@@ -1,8 +1,8 @@
 # Dhito Financial Application
 
-<p align="center">
+<!-- <p align="center">
   <img src="assets/images/logo.png" width="92" alt="Dhito Finance logo" />
-</p>
+</p> -->
 
 <p align="center">
   Offline-first personal finance tracking built with Flutter.
