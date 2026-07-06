@@ -1,0 +1,49 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Dhito Finance architecture</title>
+  <desc id="desc">Vector architecture diagram showing screens, providers, local storage, Firebase sync, and services.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="430" rx="32" fill="#F3F6FA"/>
+  <text x="70" y="62" fill="#0B1220" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">App Architecture</text>
+  <text x="70" y="92" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="650">Simple offline-first Flutter app with optional cloud sync.</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="138" width="230" height="178" rx="24" fill="#FFFFFF" stroke="#C6D3E1"/>
+    <text x="100" y="178" fill="#1D4ED8" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">Screens</text>
+    <text x="100" y="214" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Home</text>
+    <text x="100" y="240" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Transactions</text>
+    <text x="100" y="266" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Accounts</text>
+    <text x="100" y="292" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Budget, Reports, Profile</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="370" y="138" width="230" height="178" rx="24" fill="#FFFFFF" stroke="#C6D3E1"/>
+    <text x="400" y="178" fill="#047857" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">Providers</text>
+    <text x="400" y="214" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">FinanceProvider</text>
+    <text x="400" y="240" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">BudgetProvider</text>
+    <text x="400" y="266" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">CategoryProvider</text>
+    <text x="400" y="292" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">UserProvider</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="670" y="138" width="230" height="178" rx="24" fill="#FFFFFF" stroke="#C6D3E1"/>
+    <text x="700" y="178" fill="#6D28D9" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">Persistence</text>
+    <text x="700" y="214" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">SharedPreferences</text>
+    <text x="700" y="240" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Offline JSON state</text>
+    <text x="700" y="266" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Firebase Auth</text>
+    <text x="700" y="292" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Cloud Firestore sync</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="970" y="138" width="160" height="178" rx="24" fill="#FFFFFF" stroke="#C6D3E1"/>
+    <text x="1000" y="178" fill="#B45309" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">Services</text>
+    <text x="1000" y="214" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Notifications</text>
+    <text x="1000" y="240" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Biometrics</text>
+    <text x="1000" y="266" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Formatters</text>
+  </g>
+  <path d="M315 228h40" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M615 228h40" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M915 228h40" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M350 220l10 8-10 8" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M650 220l10 8-10 8" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M950 220l10 8-10 8" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
