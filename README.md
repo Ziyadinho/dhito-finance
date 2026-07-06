@@ -1,4 +1,4 @@
-#Dhito Financial Application
+# Dhito Financial Application
 
 Personal Finance Tracker built in Flutter/Dart. Tracks income, expenses, budgets, and reports — fully offline, no server needed.
 
