@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "968941468705",
+    "project_id": "dhito-ebb70",
+    "storage_bucket": "dhito-ebb70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968941468705:android:f01bf97290fc82a898f760",
+        "android_client_info": {
+          "package_name": "com.example.finance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvPc5i6jSQv9R6c1rYls0OsEoYlrpkQqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
